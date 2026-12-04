@@ -1,5 +1,37 @@
 {
     "Friday 04th Dec 2026 - Schedule Time UK GMT": {
+        "PPV Events": [
+            {
+                "time": "22:00",
+                "event": "🏁 2026 Snowbird Outlaw Nationals at Bradenton Motorsports Park",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "168"
+                    }
+                ]
+            },
+            {
+                "time": "22:30",
+                "event": "🏁 2026 Snowball Derby at Five Flags Speedway",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "169"
+                    }
+                ]
+            },
+            {
+                "time": "03:00",
+                "event": "🏁 2026 Eibach Gateway Dirt Nationals",
+                "channels": [
+                    {
+                        "channel_name": "Floracing",
+                        "channel_id": "170"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "time": "19:30",
@@ -2220,6 +2252,10 @@
                 "event": "🥋 ACA 210 : Esengulov vs Shamilov",
                 "channels": [
                     {
+                        "channel_name": "PPV events",
+                        "channel_id": "167"
+                    },
+                    {
                         "channel_name": "МАТЧ! БОЕЦ Russia",
                         "channel_id": "395"
                     }
@@ -4036,7 +4072,7 @@
         ],
         "KHL/MHL Ice Hockey 🏒": [
             {
-                "time": "13:50",
+                "time": "19:17",
                 "event": "Russia KHL/MHL - KHL TV",
                 "channels": [
                     {
@@ -4046,7 +4082,7 @@
                 ]
             },
             {
-                "time": "13:50",
+                "time": "19:17",
                 "event": "Russia KHL/MHL - KHL Prime",
                 "channels": [
                     {
