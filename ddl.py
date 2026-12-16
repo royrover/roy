@@ -30,7 +30,7 @@ def get_schedule_api_json():
     json_output = {}
 
     try:
-        url = "https://thedaddy.li/index.php"
+        url = "https://dlstreams.pk/index.php"
         response = session.get(url, timeout=15, verify=False)
         response.raise_for_status()
         html_content = response.text
