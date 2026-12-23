@@ -2,7 +2,7 @@
     "Wednesday 23rd Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas🎄🎅": [
             {
-                "time": "15:45",
+                "time": "02:03",
                 "event": "🦌⛄ Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -468,6 +468,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "152"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1217"
                     }
                 ]
             },
@@ -478,6 +482,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "153"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1220"
                     }
                 ]
             }
@@ -550,6 +558,20 @@
                     {
                         "channel_name": "Sportklub 1 Croatia",
                         "channel_id": "101"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    }
+                ]
+            },
+            {
+                "time": "20:00",
+                "event": "⚽ Malaysia 🇲🇾 - Malaysia Super League – Terengganu FC 🇲🇾 vs Kuching City FC 🇲🇾",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
                     }
                 ]
             },
@@ -570,6 +592,10 @@
                     {
                         "channel_name": "Skai TV Greece",
                         "channel_id": "59"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -584,6 +610,10 @@
                     {
                         "channel_name": "Sportklub 5 Croatia",
                         "channel_id": "68"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     }
                 ]
             },
@@ -618,12 +648,26 @@
                 ]
             },
             {
+                "time": "22:35",
+                "event": "⚽ UAE 🇦🇪 - UAE Pro League – Ajman Club 🇦🇪 vs Al Wasl FC 🇦🇪",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    }
+                ]
+            },
+            {
                 "time": "23:00",
                 "event": "⚽ Morocco - Botola Pro : RSB Berkane 🇲🇦 vs Widad Témara 🇲🇦",
                 "channels": [
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     }
                 ]
             },
@@ -634,6 +678,10 @@
                     {
                         "channel_name": "Thmanyah 1",
                         "channel_id": "4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     },
                     {
                         "channel_name": "KTV Sport",
@@ -690,6 +738,10 @@
                     {
                         "channel_name": "A Spor Turkey",
                         "channel_id": "1011"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
                     }
                 ]
             },
@@ -704,6 +756,10 @@
                     {
                         "channel_name": "Arena Sport 2 Serbia",
                         "channel_id": "430"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -712,8 +768,8 @@
                 "event": "⚽ Turkey - Turkish Cup : Galatasaray 🇹🇷 vs 1984 Muşspor 🇹🇷",
                 "channels": [
                     {
-                        "channel_name": "A Spor Turkey",
-                        "channel_id": "1011"
+                        "channel_name": "ATV Turkey",
+                        "channel_id": "1000"
                     },
                     {
                         "channel_name": "Sportdigital FUSSBALL",
@@ -776,6 +832,10 @@
                     {
                         "channel_name": "Sportklub 7 Croatia",
                         "channel_id": "76"
+                    },
+                    {
+                        "channel_name": "MagentaSport 1 League Greece",
+                        "channel_id": "3023"
                     }
                 ]
             },
@@ -820,6 +880,10 @@
                     {
                         "channel_name": "Sport TV1 Portugal",
                         "channel_id": "49"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1219"
                     }
                 ]
             }
@@ -1070,6 +1134,10 @@
                         "channel_id": "44"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
+                    },
+                    {
                         "channel_name": "TSN3",
                         "channel_id": "113"
                     },
@@ -1086,6 +1154,10 @@
                     {
                         "channel_name": "ESPN USA",
                         "channel_id": "44"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1221"
                     },
                     {
                         "channel_name": "TSN3",
@@ -1438,6 +1510,10 @@
                         "channel_id": "10"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 3 Spain",
                         "channel_id": "15"
                     },
@@ -1506,6 +1582,10 @@
                     {
                         "channel_name": "Sportklub 8 Croatia",
                         "channel_id": "77"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 311",
+                        "channel_id": "3012"
                     }
                 ]
             },
@@ -1516,6 +1596,10 @@
                     {
                         "channel_name": "Magenta Sport 312",
                         "channel_id": "12"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
                     },
                     {
                         "channel_name": "M+ Vamos Spain",
@@ -1540,6 +1624,10 @@
                     {
                         "channel_name": "Sportklub 3 Croatia",
                         "channel_id": "103"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 312",
+                        "channel_id": "3013"
                     }
                 ]
             },
@@ -1550,6 +1638,10 @@
                     {
                         "channel_name": "Magenta Sport 314",
                         "channel_id": "13"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
                     },
                     {
                         "channel_name": "M+ Baloncesto 3 Spain",
@@ -1570,6 +1662,10 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 314",
+                        "channel_id": "3014"
                     }
                 ]
             },
@@ -1580,6 +1676,10 @@
                     {
                         "channel_name": "Magenta Sport 315",
                         "channel_id": "14"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1218"
                     },
                     {
                         "channel_name": "M+ Baloncesto 4 Spain",
@@ -1600,6 +1700,10 @@
                     {
                         "channel_name": "Sportklub 1 Croatia",
                         "channel_id": "101"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 315",
+                        "channel_id": "3015"
                     }
                 ]
             }
@@ -1612,6 +1716,10 @@
                     {
                         "channel_name": "MagentaSport 4 Greece",
                         "channel_id": "625"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     },
                     {
                         "channel_name": "TRT SPOR Turkey",
@@ -1788,6 +1896,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
                     }
                 ]
             },
@@ -1852,6 +1964,10 @@
                     {
                         "channel_name": "Sportsnet West",
                         "channel_id": "407"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012"
                     }
                 ]
             },
@@ -1870,6 +1986,10 @@
                     {
                         "channel_name": "Chicago Sports Network",
                         "channel_id": "776"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
                     }
                 ]
             },
@@ -1884,6 +2004,10 @@
                     {
                         "channel_name": "MSG USA",
                         "channel_id": "765"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5014"
                     }
                 ]
             },
@@ -1906,6 +2030,10 @@
                     {
                         "channel_name": "ESPN 1 NL",
                         "channel_id": "379"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5015"
                     }
                 ]
             },
@@ -1928,6 +2056,10 @@
                     {
                         "channel_name": "TSN4",
                         "channel_id": "114"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5016"
                     }
                 ]
             },
@@ -1938,6 +2070,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "10"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5017"
                     }
                 ]
             },
@@ -1948,6 +2084,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "11"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5018"
                     }
                 ]
             },
@@ -1958,6 +2098,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "12"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5019"
                     }
                 ]
             },
@@ -1976,6 +2120,10 @@
                     {
                         "channel_name": "ESPN 1 NL",
                         "channel_id": "379"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5020"
                     }
                 ]
             },
@@ -1990,6 +2138,10 @@
                     {
                         "channel_name": "NBCS California",
                         "channel_id": "755"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5021"
                     }
                 ]
             },
@@ -2024,6 +2176,10 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5022"
                     }
                 ]
             }
@@ -2498,7 +2654,7 @@
         ],
         "KHL/MHL Ice Hockey 🏒": [
             {
-                "time": "15:45",
+                "time": "02:03",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -2508,7 +2664,7 @@
                 ]
             },
             {
-                "time": "15:45",
+                "time": "02:03",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -2588,6 +2744,10 @@
                     {
                         "channel_name": "Magenta Sport 308",
                         "channel_id": "24"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 308",
+                        "channel_id": "3096"
                     }
                 ]
             },
@@ -2598,6 +2758,10 @@
                     {
                         "channel_name": "Magenta Sport 304",
                         "channel_id": "25"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 304",
+                        "channel_id": "3094"
                     }
                 ]
             },
@@ -2608,6 +2772,10 @@
                     {
                         "channel_name": "Magenta Sport 306",
                         "channel_id": "26"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 306",
+                        "channel_id": "3099"
                     }
                 ]
             },
@@ -2618,6 +2786,10 @@
                     {
                         "channel_name": "Magenta Sport 307",
                         "channel_id": "27"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 307",
+                        "channel_id": "3097"
                     }
                 ]
             },
@@ -2628,6 +2800,10 @@
                     {
                         "channel_name": "Magenta Sport 302",
                         "channel_id": "28"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 302",
+                        "channel_id": "3095"
                     }
                 ]
             },
@@ -2638,6 +2814,10 @@
                     {
                         "channel_name": "Magenta Sport 305",
                         "channel_id": "29"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 305",
+                        "channel_id": "4000"
                     }
                 ]
             },
@@ -2648,6 +2828,10 @@
                     {
                         "channel_name": "Magenta Sport 303",
                         "channel_id": "30"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 303",
+                        "channel_id": "3098"
                     }
                 ]
             },
