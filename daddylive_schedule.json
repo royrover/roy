@@ -2,7 +2,7 @@
     "Friday 25th Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas 🎄🎅": [
             {
-                "time": "15:41",
+                "time": "01:25",
                 "event": "🦌⛄ Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -400,12 +400,46 @@
                 ]
             },
             {
+                "time": "22:00",
+                "event": "⚽ Iraq 🇮🇶 - Iraq Stars League – Al Minaa SC 🇮🇶 vs Al Golan 🇮🇶",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    }
+                ]
+            },
+            {
+                "time": "22:00",
+                "event": "⚽ Bahrain 🇧🇭 - Bahraini Premier League – Manama Club 🇧🇭 vs Al-Najma SC 🇧🇭",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    }
+                ]
+            },
+            {
+                "time": "22:00",
+                "event": "⚽ Bahrain 🇧🇭 - Bahraini Premier League – Al Ittifaq 🇧🇭 vs A'Ali Club 🇧🇭",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    }
+                ]
+            },
+            {
                 "time": "22:35",
                 "event": "⚽ UAE Pro League : Shabab Al Ahli 🇦🇪 vs Al Wahda 🇦🇪",
                 "channels": [
                     {
                         "channel_name": "Abu Dhabi Sports 1",
                         "channel_id": "600"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     }
                 ]
             },
@@ -416,6 +450,10 @@
                     {
                         "channel_name": "TV 6 Algeria",
                         "channel_id": "8"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -426,6 +464,10 @@
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     }
                 ]
             }
@@ -614,7 +656,7 @@
         ],
         "Wrestling (SmackDown) 🤼": [
             {
-                "time": "02:30",
+                "time": "08:00",
                 "event": "🤼 WWE Friday Night SmackDown",
                 "channels": [
                     {
@@ -648,6 +690,18 @@
                     {
                         "channel_name": "TSN3",
                         "channel_id": "113"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012"
                     }
                 ]
             },
@@ -830,6 +884,10 @@
                         "channel_id": "44"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    },
+                    {
                         "channel_name": "ABC USA",
                         "channel_id": "51"
                     },
@@ -944,6 +1002,18 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5042"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
                     }
                 ]
             },
