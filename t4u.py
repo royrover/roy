@@ -17,7 +17,7 @@ def get_data():
             
             # รอหรือเข้าไปที่ API endpoint โดยตรงผ่านหน้าเว็บที่เปิดอยู่
             print("กำลังดึง API signer-url...")
-            response = page.goto("https://true4u.com/live-api/signer-url?prefix=/live/", wait_until="domcontentloaded", timeout=30000)
+            response = page.goto("https://www.true4u.com/public-api/live/signer-url?prefix=/live/", wait_until="domcontentloaded", timeout=30000)
             
             if response and response.status == 200:
                 raw_url = page.inner_text("body") # ดึงข้อความ URL จากหน้าเว็บ
