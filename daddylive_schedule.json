@@ -1400,6 +1400,10 @@
                         "channel_id": "3"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    },
+                    {
                         "channel_name": "USA Network",
                         "channel_id": "343"
                     },
@@ -1534,6 +1538,10 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "5012"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4001"
                     }
                 ]
             }
@@ -1738,6 +1746,10 @@
                         "channel_id": "40"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
+                    },
+                    {
                         "channel_name": "Sky Sports Tennis UK",
                         "channel_id": "46"
                     },
@@ -1806,6 +1818,10 @@
                     {
                         "channel_name": "Tennis Channel",
                         "channel_id": "40"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
                     },
                     {
                         "channel_name": "Sky Sports Tennis UK",
@@ -1892,8 +1908,8 @@
                 "event": "🎾 ATP - Singles: 🇫🇷 Arthur Fils vs 🇬🇧 Arthur Fery",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk",
-                        "channel_id": "00"
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1658"
                     }
                 ]
             },
@@ -1902,8 +1918,8 @@
                 "event": "🎾 ATP - Singles: 🇮🇹 Flavio Cobolli vs 🇩🇰 Holger Rune",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk",
-                        "channel_id": "00"
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1654"
                     }
                 ]
             }
@@ -1934,8 +1950,8 @@
                 "event": "🎾 WTA - Singles: 🇫🇷 Diane Parry vs 🇬🇧 Emma Raducanu",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk",
-                        "channel_id": "00"
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1651"
                     }
                 ]
             },
@@ -1944,8 +1960,8 @@
                 "event": "🎾 WTA - Singles: 🇮🇹 Elisabetta Cocciaretto vs 🇩🇰 Clara Tauson",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk",
-                        "channel_id": "00"
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1653"
                     }
                 ]
             }
@@ -2031,11 +2047,15 @@
         "Wrestling (WWE) 🤼": [
             {
                 "time": "03:45",
-                "event": "🤼 All Elite Wrestling AEW : Dynamite",
+                "event": "🤼 All Elite Wrestling AEW : New Year Smash",
                 "channels": [
                     {
                         "channel_name": "TBS USA",
                         "channel_id": "336"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     },
                     {
                         "channel_name": "TSN4",
@@ -2110,6 +2130,10 @@
                     {
                         "channel_name": "TNT USA",
                         "channel_id": "3081"
+                    },
+                    {
+                        "channel_name": "TNT USA",
+                        "channel_id": "3081"
                     }
                 ]
             },
@@ -2120,6 +2144,10 @@
                     {
                         "channel_name": "ABC USA",
                         "channel_id": "51"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     },
                     {
                         "channel_name": "ABC NY USA",
@@ -2214,6 +2242,14 @@
                     {
                         "channel_name": "ESPN2 Brazil",
                         "channel_id": "82"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2004"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5045"
                     }
                 ]
             }
@@ -2312,6 +2348,10 @@
                         "channel_id": "5"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
+                    },
+                    {
                         "channel_name": "Monumental Sports Network",
                         "channel_id": "778"
                     },
@@ -2330,6 +2370,18 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4065"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5014"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5015"
                     }
                 ]
             },
@@ -2342,6 +2394,10 @@
                         "channel_id": "6"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
+                    },
+                    {
                         "channel_name": "NBA TV USA",
                         "channel_id": "404"
                     },
@@ -2352,6 +2408,18 @@
                     {
                         "channel_name": "Sport 5 Stars Israel",
                         "channel_id": "147"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4066"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5016"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5017"
                     }
                 ]
             },
@@ -2364,12 +2432,24 @@
                         "channel_id": "7"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "TSN4",
                         "channel_id": "114"
                     },
                     {
                         "channel_name": "TSN5",
                         "channel_id": "115"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5018"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5019"
                     }
                 ]
             },
@@ -2382,12 +2462,24 @@
                         "channel_id": "8"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
+                    },
+                    {
                         "channel_name": "Sportsnet One",
                         "channel_id": "411"
                     },
                     {
                         "channel_name": "NBCS Philadelphia",
                         "channel_id": "777"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5020"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5021"
                     }
                 ]
             },
@@ -2398,6 +2490,10 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "9"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
                     },
                     {
                         "channel_name": "Space City Home Network",
@@ -2434,6 +2530,14 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5022"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5023"
                     }
                 ]
             },
@@ -2444,6 +2548,22 @@
                     {
                         "channel_name": "NBA League Pass",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Home)",
+                        "channel_id": "5024"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5025"
+                    },
+                    {
+                        "channel_name": "Backup Stream (Away)",
+                        "channel_id": "5025"
                     }
                 ]
             }
@@ -2510,6 +2630,16 @@
                 ]
             },
             {
+                "time": "02:00",
+                "event": "🏀 Men's College Basketball : Iowa vs Michigan State",
+                "channels": [
+                    {
+                        "channel_name": "Big Ten Network",
+                        "channel_id": "397"
+                    }
+                ]
+            },
+            {
                 "time": "03:00",
                 "event": "🏀 Men's College Basketball : Iona vs Siena",
                 "channels": [
@@ -2536,6 +2666,16 @@
                     {
                         "channel_name": "Channel Not Listed 💬#JustAsk in Chat — our Mods &amp; Staff will provide a Working Stream Link. 🔗",
                         "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "04:00",
+                "event": "🏀 Men's College Basketball : Oregon vs Penn State",
+                "channels": [
+                    {
+                        "channel_name": "Big Ten Network",
+                        "channel_id": "397"
                     }
                 ]
             },
@@ -2569,6 +2709,18 @@
                     }
                 ]
             },
+            {
+                "time": "07:00",
+                "event": "🏀 Men's College Basketball : Valparaiso vs Bradley",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed 💬#JustAsk in Chat — our Mods &amp; Staff will provide a Working Stream Link. 🔗",
+                        "channel_id": "00"
+                    }
+                ]
+            }
+        ],
+        "Women's College Basketball 🏀": [
             {
                 "time": "00:00",
                 "event": "🏀 Women's College Basketball : Michigan vs Purdue",
@@ -2631,16 +2783,6 @@
             },
             {
                 "time": "02:00",
-                "event": "🏀 Men's College Basketball : Iowa vs Michigan State",
-                "channels": [
-                    {
-                        "channel_name": "Big Ten Network",
-                        "channel_id": "397"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
                 "event": "🏀 Women's College Basketball : Towson vs Stony Brook",
                 "channels": [
                     {
@@ -2670,28 +2812,8 @@
                 ]
             },
             {
-                "time": "04:00",
-                "event": "🏀 Men's College Basketball : Oregon vs Penn State",
-                "channels": [
-                    {
-                        "channel_name": "Big Ten Network",
-                        "channel_id": "397"
-                    }
-                ]
-            },
-            {
                 "time": "06:00",
                 "event": "🏀 Women's College Basketball : Quinnipiac vs Saint Peter's",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed 💬#JustAsk in Chat — our Mods &amp; Staff will provide a Working Stream Link. 🔗",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "07:00",
-                "event": "🏀 Men's College Basketball : Valparaiso vs Bradley",
                 "channels": [
                     {
                         "channel_name": "Channel Not Listed 💬#JustAsk in Chat — our Mods &amp; Staff will provide a Working Stream Link. 🔗",
@@ -2992,6 +3114,10 @@
                         "channel_id": "60"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    },
+                    {
                         "channel_name": "Sky Sports+ UK",
                         "channel_id": "36"
                     },
@@ -3038,6 +3164,18 @@
                     {
                         "channel_name": "Arena Sport 5 Serbia",
                         "channel_id": "940"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
                     }
                 ]
             }
@@ -3076,7 +3214,7 @@
         ],
         "KHL/MHL Ice Hockey 🏒": [
             {
-                "time": "00:19",
+                "time": "06:32",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3086,7 +3224,7 @@
                 ]
             },
             {
-                "time": "00:19",
+                "time": "06:32",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3118,6 +3256,10 @@
                         "channel_id": "10"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    },
+                    {
                         "channel_name": "Sport TV1 Portugal",
                         "channel_id": "49"
                     },
@@ -3136,6 +3278,10 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "5043"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4050"
                     }
                 ]
             },
@@ -3146,6 +3292,10 @@
                     {
                         "channel_name": "NHL Gamecenter",
                         "channel_id": "11"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
                     },
                     {
                         "channel_name": "Chicago Sports Network",
@@ -3182,6 +3332,10 @@
                     {
                         "channel_name": "Backup Stream",
                         "channel_id": "5044"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5051"
                     }
                 ]
             },
@@ -3192,6 +3346,10 @@
                     {
                         "channel_name": "NHL Gamecenter",
                         "channel_id": "12"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     },
                     {
                         "channel_name": "Viaplay Sports 2 UK",
@@ -3208,6 +3366,10 @@
                     {
                         "channel_name": "Sport 5 Stars Israel",
                         "channel_id": "147"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4052"
                     }
                 ]
             },
@@ -3218,6 +3380,10 @@
                     {
                         "channel_name": "NHL Gamecenter",
                         "channel_id": "13"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     },
                     {
                         "channel_name": "NBCS Philadelphia",
@@ -3240,6 +3406,10 @@
                     {
                         "channel_name": "NHL Gamecenter",
                         "channel_id": "14"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     },
                     {
                         "channel_name": "SportsNet Pittsburgh",
@@ -3272,6 +3442,18 @@
                     {
                         "channel_name": "V Sport Vinter",
                         "channel_id": "15"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4054"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5047"
                     }
                 ]
             }
@@ -3606,6 +3788,10 @@
                     {
                         "channel_name": "TNT Sports 1 UK",
                         "channel_id": "31"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     },
                     {
                         "channel_name": "Sky Sport 2 NZ",
